@@ -24959,8 +24959,8 @@
             <name>
                 <narrative>National Scouts and Guide Organization</narrative>
             </name>
-            <codeforiati:organisation-type-code>22</codeforiati:organisation-type-code>
-            <codeforiati:organisation-type>National NGO</codeforiati:organisation-type>
+            <codeforiati:organisation-type-code>21</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>International NGO</codeforiati:organisation-type>
             <codeforiati:hq-country-or-region>India</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>nsgoindia</codeforiati:registry-identifier>
         </codelist-item>
@@ -25283,6 +25283,16 @@
             <codeforiati:organisation-type>Government</codeforiati:organisation-type>
             <codeforiati:hq-country-or-region>Sweden</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>swam</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>SE-ON-802407-2160</code>
+            <name>
+                <narrative>Män för Jämställdhet</narrative>
+            </name>
+            <codeforiati:organisation-type-code>22</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>National NGO</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Sweden</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>man</codeforiati:registry-identifier>
         </codelist-item>
         <codelist-item status="active">
             <code>GH-TIN-V0004994299</code>
@@ -25765,6 +25775,56 @@
             <codeforiati:registry-identifier>farnebofhsk</codeforiati:registry-identifier>
         </codelist-item>
         <codelist-item status="active">
+            <code>XI-GRID-grid.415021.3</code>
+            <name>
+                <narrative>South African Medical Research Council</narrative>
+            </name>
+            <codeforiati:organisation-type-code>80</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>Academic, Training and Research</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>South Africa</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>samrc</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>SE-ON-802482-4115</code>
+            <name>
+                <narrative>Insamlingsstiftelsen Shared City Foundation</narrative>
+            </name>
+            <codeforiati:organisation-type-code>22</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>National NGO</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Sweden</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>scf</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>US-SAM-LQTJNBUD91Q3</code>
+            <name>
+                <narrative>Atlantic Council of the United States, Inc. (The)</narrative>
+            </name>
+            <codeforiati:organisation-type-code>80</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>Academic, Training and Research</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>United States of America (the)</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>atlantic_council</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>GT-NIT-3534423-7</code>
+            <name>
+                <narrative>Asociación para el Desarrollo Legislativo y la Democracia  (LEGIS)</narrative>
+            </name>
+            <codeforiati:organisation-type-code>80</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>Academic, Training and Research</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Guatemala</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>legis</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>EG-CR-93167</code>
+            <name>
+                <narrative>Transport for Cairo L.L.C.</narrative>
+            </name>
+            <codeforiati:organisation-type-code>70</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>Private Sector</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Egypt</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>transportforcairo</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
             <code>BE-BCE_KBO-0648.708.779</code>
             <name>
                 <narrative>European Partnership for Democracy (EPD)</narrative>
@@ -25787,7 +25847,7 @@
         <codelist-item status="active">
             <code>UA-EDR-38907831</code>
             <name>
-                <narrative>Bureau of Gender Strategies and Budgeting</narrative>
+                <narrative>Bureau of Gender Strategy and Budgeting</narrative>
             </name>
             <codeforiati:organisation-type-code>22</codeforiati:organisation-type-code>
             <codeforiati:organisation-type>National NGO</codeforiati:organisation-type>
@@ -25815,6 +25875,16 @@
             <codeforiati:registry-identifier>llee</codeforiati:registry-identifier>
         </codelist-item>
         <codelist-item status="active">
+            <code>US-EIN-13-1624102</code>
+            <name>
+                <narrative>National Audubon Society</narrative>
+            </name>
+            <codeforiati:organisation-type-code>22</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>National NGO</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>United States of America (the)</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>audubon</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
             <code>SE-ON-802404-5836</code>
             <name>
                 <narrative>Left International Forum</narrative>
@@ -25823,6 +25893,16 @@
             <codeforiati:organisation-type>Other</codeforiati:organisation-type>
             <codeforiati:hq-country-or-region>Sweden</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>lif</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>BR-CNPJ-15180714-0001-04</code>
+            <name>
+                <narrative>Universidade Federal da Bahia</narrative>
+            </name>
+            <codeforiati:organisation-type-code>80</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>Academic, Training and Research</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Brazil</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>ufba25</codeforiati:registry-identifier>
         </codelist-item>
         <codelist-item status="active">
             <code>SE-ON-902000-3845</code>
