@@ -2143,7 +2143,7 @@
             <codeforiati:hq-country-or-region>(No country assigned)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>ec-fpi</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>XI-IATI-EC_NEAR</code>
             <name>
                 <narrative>European Commission - Neighbourhood and Enlargement Negotiations</narrative>
@@ -7432,8 +7432,8 @@
                 <narrative xml:lang="es">Stichting Deltares</narrative>
                 <narrative xml:lang="pt">Stichting Deltares</narrative>
             </name>
-            <codeforiati:organisation-type-code>80</codeforiati:organisation-type-code>
-            <codeforiati:organisation-type>Academic, Training and Research</codeforiati:organisation-type>
+            <codeforiati:organisation-type-code>60</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>Foundation</codeforiati:organisation-type>
             <codeforiati:hq-country-or-region>Netherlands (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>deltares</codeforiati:registry-identifier>
         </codelist-item>
@@ -24959,8 +24959,8 @@
             <name>
                 <narrative>National Scouts and Guide Organization</narrative>
             </name>
-            <codeforiati:organisation-type-code>22</codeforiati:organisation-type-code>
-            <codeforiati:organisation-type>National NGO</codeforiati:organisation-type>
+            <codeforiati:organisation-type-code>21</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>International NGO</codeforiati:organisation-type>
             <codeforiati:hq-country-or-region>India</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>nsgoindia</codeforiati:registry-identifier>
         </codelist-item>
@@ -25745,6 +25745,16 @@
             <codeforiati:registry-identifier>slu</codeforiati:registry-identifier>
         </codelist-item>
         <codelist-item status="active">
+            <code>SE-ON-802006-2660</code>
+            <name>
+                <narrative>Stockholm International Peace Research Institute</narrative>
+            </name>
+            <codeforiati:organisation-type-code>60</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>Foundation</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Sweden</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>sipri</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
             <code>SE-ON-202100‑5448</code>
             <name>
                 <narrative>Skatteverket</narrative>
@@ -25763,6 +25773,16 @@
             <codeforiati:organisation-type>Academic, Training and Research</codeforiati:organisation-type>
             <codeforiati:hq-country-or-region>Sweden</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>farnebofhsk</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>ZA-CIP-2002-024027-08</code>
+            <name>
+                <narrative>Centre for the AIDS Program of Research in South Africa NPC</narrative>
+            </name>
+            <codeforiati:organisation-type-code>80</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>Academic, Training and Research</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>South Africa</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>cap-sa</codeforiati:registry-identifier>
         </codelist-item>
         <codelist-item status="active">
             <code>BE-BCE_KBO-0648.708.779</code>
@@ -25787,12 +25807,132 @@
         <codelist-item status="active">
             <code>UA-EDR-38907831</code>
             <name>
-                <narrative>Bureau of Gender Strategies and Budgeting</narrative>
+                <narrative>Bureau of Gender Strategy and Budgeting</narrative>
             </name>
             <codeforiati:organisation-type-code>22</codeforiati:organisation-type-code>
             <codeforiati:organisation-type>National NGO</codeforiati:organisation-type>
             <codeforiati:hq-country-or-region>Ukraine</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>gb</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>US-EIN-47-5412885</code>
+            <name>
+                <narrative>Amped Innovation PBC</narrative>
+            </name>
+            <codeforiati:organisation-type-code>70</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>Private Sector</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>United States of America (the)</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>ampedinnovation</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>XI-GRID-grid.415021.3</code>
+            <name>
+                <narrative>South African Medical Research Council</narrative>
+            </name>
+            <codeforiati:organisation-type-code>80</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>Academic, Training and Research</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>South Africa</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>samrc</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>SE-ON-802482-4115</code>
+            <name>
+                <narrative>Insamlingsstiftelsen Shared City Foundation</narrative>
+            </name>
+            <codeforiati:organisation-type-code>22</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>National NGO</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Sweden</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>scf</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>SE-ON-802453-6503</code>
+            <name>
+                <narrative>Listeners without Borders</narrative>
+            </name>
+            <codeforiati:organisation-type-code>21</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>International NGO</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Sweden</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>listeners-without-borders</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>GT-NIT-3534423-7</code>
+            <name>
+                <narrative>Asociación para el Desarrollo Legislativo y la Democracia  (LEGIS)</narrative>
+            </name>
+            <codeforiati:organisation-type-code>72</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>Private Sector in Aid Recipient Country</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Guatemala</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>legis</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>EG-CR-93167</code>
+            <name>
+                <narrative>Transport for Cairo L.L.C.</narrative>
+            </name>
+            <codeforiati:organisation-type-code>70</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>Private Sector</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Egypt</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>transportforcairo</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>ID-DJP-958368623016000</code>
+            <name>
+                <narrative>PT Solusi Sirkular Indonesia (Alner)</narrative>
+            </name>
+            <codeforiati:organisation-type-code>72</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>Private Sector in Aid Recipient Country</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Indonesia</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>alner</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>US-SAM-LQTJNBUD91Q3</code>
+            <name>
+                <narrative>Atlantic Council of the United States, Inc. (The)</narrative>
+            </name>
+            <codeforiati:organisation-type-code>80</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>Academic, Training and Research</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>United States of America (the)</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>atlantic_council</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>TZ-NNCB-00NGO-R1-00174</code>
+            <name>
+                <narrative>Tanzania human rights defenders coalition</narrative>
+            </name>
+            <codeforiati:organisation-type-code>22</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>National NGO</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Tanzania, the United Republic of</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>thrdc</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>SE-ON-802407-2160</code>
+            <name>
+                <narrative>Män för Jämställdhet</narrative>
+            </name>
+            <codeforiati:organisation-type-code>22</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>National NGO</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Sweden</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>man</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>XI-IATI-SYN</code>
+            <name>
+                <narrative>Sudanese Youth Network for Ending the War and Establishing a Democratic Civil Transformation (SYN)</narrative>
+            </name>
+            <codeforiati:organisation-type-code>23</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>Regional NGO</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Sudan (the)</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>sudanese-youth-network</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>SE-ON-875002-7800</code>
+            <name>
+                <narrative>Insamlingsstiftelsen Ankaret (Ankarstiftelsen)</narrative>
+            </name>
+            <codeforiati:organisation-type-code>60</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>Foundation</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Sweden</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>sak</codeforiati:registry-identifier>
         </codelist-item>
         <codelist-item status="active">
             <code>GB-CHC-1182208</code>
@@ -25815,6 +25955,56 @@
             <codeforiati:registry-identifier>llee</codeforiati:registry-identifier>
         </codelist-item>
         <codelist-item status="active">
+            <code>US-EIN-13-1624102</code>
+            <name>
+                <narrative>National Audubon Society</narrative>
+            </name>
+            <codeforiati:organisation-type-code>22</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>National NGO</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>United States of America (the)</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>audubon</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>SE-ON-802433-6623</code>
+            <name>
+                <narrative>Operation 1325</narrative>
+            </name>
+            <codeforiati:organisation-type-code>22</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>National NGO</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Sweden</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>op1325</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>VN-MOST-A-1684</code>
+            <name>
+                <narrative>Research Institute for Disaster and Environments (RIDES)</narrative>
+            </name>
+            <codeforiati:organisation-type-code>80</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>Academic, Training and Research</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Viet Nam</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>rides</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>SL-NRA-1000052362</code>
+            <name>
+                <narrative>We Are Purposeful</narrative>
+            </name>
+            <codeforiati:organisation-type-code>22</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>National NGO</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Sierra Leone</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>purposeful</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>CD-MINJ-42579</code>
+            <name>
+                <narrative>Centre de Recherche sur l'Anti-Corruption (CERC)</narrative>
+            </name>
+            <codeforiati:organisation-type-code>22</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>National NGO</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Congo (the Democratic Republic of the)</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>cerc</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
             <code>SE-ON-802404-5836</code>
             <name>
                 <narrative>Left International Forum</narrative>
@@ -25825,6 +26015,76 @@
             <codeforiati:registry-identifier>lif</codeforiati:registry-identifier>
         </codelist-item>
         <codelist-item status="active">
+            <code>SE-ON-802479-5828</code>
+            <name>
+                <narrative>Insamlingsstiftelsen War Child</narrative>
+            </name>
+            <codeforiati:organisation-type-code>21</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>International NGO</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Sweden</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>warchild_sweden</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>SE-ON-845000-2921</code>
+            <name>
+                <narrative>ABF Skåne</narrative>
+            </name>
+            <codeforiati:organisation-type-code>23</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>Regional NGO</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Sweden</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>abf-skane</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>ZW-PVO-149-26</code>
+            <name>
+                <narrative>Zimbabwe Lawyers for Human Rights</narrative>
+            </name>
+            <codeforiati:organisation-type-code>22</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>National NGO</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Zimbabwe</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>zlhr</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>US-SAM-ED1ZKHMLK527</code>
+            <name>
+                <narrative>Global Communities Inc</narrative>
+            </name>
+            <codeforiati:organisation-type-code>21</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>International NGO</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>United States of America (the)</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>gci</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>NP-CRO-177439-074-075</code>
+            <name>
+                <narrative>Youth Innovation Lab Nepal</narrative>
+            </name>
+            <codeforiati:organisation-type-code>22</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>National NGO</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Nepal</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>yi-lab</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>BR-CNPJ-15180714-0001-04</code>
+            <name>
+                <narrative>Universidade Federal da Bahia</narrative>
+            </name>
+            <codeforiati:organisation-type-code>80</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>Academic, Training and Research</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Brazil</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>ufba25</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>SE-ON-802452-4681</code>
+            <name>
+                <narrative>ALEF, Adult Learning and Empowerment Facilitators</narrative>
+            </name>
+            <codeforiati:organisation-type-code>22</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>National NGO</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Sweden</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>alef</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
             <code>SE-ON-902000-3845</code>
             <name>
                 <narrative>Global Water Partnership</narrative>
@@ -25833,6 +26093,46 @@
             <codeforiati:organisation-type>International NGO</codeforiati:organisation-type>
             <codeforiati:hq-country-or-region>Sweden</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>gwp</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>PH-SEC-2025030194213-03</code>
+            <name>
+                <narrative>The Migrasia Center for Global Assistance</narrative>
+            </name>
+            <codeforiati:organisation-type-code>22</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>National NGO</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Philippines (the)</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>migrasia</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>SE-ON-802497-5123</code>
+            <name>
+                <narrative>Global Idé ideell förening</narrative>
+            </name>
+            <codeforiati:organisation-type-code>22</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>National NGO</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Sweden</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>gi_sweden</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>GB-COH-03144199</code>
+            <name>
+                <narrative>MAF International</narrative>
+            </name>
+            <codeforiati:organisation-type-code>21</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>International NGO</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>maf</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>JO-CCD-200164887</code>
+            <name>
+                <narrative>EcoPeace Middle East</narrative>
+            </name>
+            <codeforiati:organisation-type-code>23</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>Regional NGO</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>(No country assigned)</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>ecopeace</codeforiati:registry-identifier>
         </codelist-item>
         <codelist-item status="active">
             <code>XI-ROR-026A3NK20</code>
