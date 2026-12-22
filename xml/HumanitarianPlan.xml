@@ -11,6 +11,296 @@
     </metadata>
     <codelist-items>
         <codelist-item status="active">
+            <code>HAFG27</code>
+            <name>
+                <narrative>Afghanistan Humanitarian Needs and Response Plan 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Humanitarian needs and response plan</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>HBFA27</code>
+            <name>
+                <narrative>Burkina Faso Besoins Humanitaires et Plan de Réponse 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Humanitarian needs and response plan</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>HCMR27</code>
+            <name>
+                <narrative>Cameroon Humanitarian Needs and Response Plan 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Humanitarian needs and response plan</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>HCOL27</code>
+            <name>
+                <narrative>Colombia Necesidades Humanitarias y Plan de Respuesta 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Humanitarian needs and response plan</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>OCUB27</code>
+            <name>
+                <narrative>Cuba Plan of Action 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Other</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>HHTI27</code>
+            <name>
+                <narrative>Haiti Besoins Humanitaires et Plan de Réponse 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Humanitarian needs and response plan</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>FHND27</code>
+            <name>
+                <narrative>Honduras Drought Flash Appeal 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Flash appeal</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>HMLI27</code>
+            <name>
+                <narrative>Mali Besoins Humanitaires et Plan de Réponse 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Humanitarian needs and response plan</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>HMOZ27</code>
+            <name>
+                <narrative>Mozambique Humanitarian Needs and Response Plan 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Humanitarian needs and response plan</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>HMMR27</code>
+            <name>
+                <narrative>Myanmar Humanitarian Needs and Response Plan 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Humanitarian needs and response plan</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>HNER27</code>
+            <name>
+                <narrative>Niger Besoins Humanitaires et Plan de Réponse 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Humanitarian needs and response plan</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>HNGA27</code>
+            <name>
+                <narrative>Nigeria Humanitarian Needs and Response Plan 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Humanitarian needs and response plan</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>HPSE27</code>
+            <name>
+                <narrative>OPT Humanitarian Needs and Response Plan 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Humanitarian needs and response plan</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>FPNG27</code>
+            <name>
+                <narrative>Papua New Guinea - El Niño Drought Response Plan 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Flash appeal</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-04-30</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>RREG27</code>
+            <name>
+                <narrative>Regional Migrant Response Plan for Horn of Africa to Yemen and Southern Africa 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Regional response plan</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>RBGD27</code>
+            <name>
+                <narrative>Rohingya Humanitarian Crisis Joint Response Plan 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Regional response plan</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>HCAF27</code>
+            <name>
+                <narrative>République Centrafricaine Besoins Humanitaires et Plan de Réponse 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Humanitarian needs and response plan</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>HCOD27</code>
+            <name>
+                <narrative>République Démocratique du Congo Besoins Humanitaires et Plan de Réponse 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Humanitarian needs and response plan</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>HSOM27</code>
+            <name>
+                <narrative>Somalia Humanitarian Needs and Response Plan 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Humanitarian needs and response plan</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>HSSD27</code>
+            <name>
+                <narrative>South Sudan Humanitarian Needs and Response Plan 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Humanitarian needs and response plan</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>REGYETHLBYUGA27</code>
+            <name>
+                <narrative>Sudan Emergency: Regional Refugee Response Plan 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Regional response plan</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>HSDN27</code>
+            <name>
+                <narrative>Sudan Humanitarian Needs and Response Plan 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Humanitarian needs and response plan</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>HSYR27</code>
+            <name>
+                <narrative>Syrian Arab Republic Humanitarian Needs and Response Plan 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Humanitarian needs and response plan</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>RJORLBNTUR27</code>
+            <name>
+                <narrative>Syrian Arab Republic Regional Refugee and Resilience Plan (3RP) 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Regional response plan</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>HTCD27</code>
+            <name>
+                <narrative>Tchad Besoins Humanitaires et Plan de Réponse 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Humanitarian needs and response plan</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>RUGA27</code>
+            <name>
+                <narrative>Uganda Refugee Response Plan 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Regional response plan</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>HUKR27</code>
+            <name>
+                <narrative>Ukraine Humanitarian Needs and Response Plan 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Humanitarian needs and response plan</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>HVEN27</code>
+            <name>
+                <narrative>Venezuela Plan de Respuesta Humanitaria 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Humanitarian response plan</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>HYEM27</code>
+            <name>
+                <narrative>Yemen Humanitarian Needs and Response Plan 2027</narrative>
+            </name>
+            <codeforiati:plan-type>Humanitarian needs and response plan</codeforiati:plan-type>
+            <codeforiati:plan-year>2027</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2027-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2027-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
             <code>HAFG26</code>
             <name>
                 <narrative>Afghanistan Humanitarian Needs and Response Plan 2026</narrative>
@@ -91,6 +381,16 @@
             <codeforiati:plan-end-date>2026-12-31</codeforiati:plan-end-date>
         </codelist-item>
         <codelist-item status="active">
+            <code>FHND26</code>
+            <name>
+                <narrative>Honduras Drought Flash Appeal 2026</narrative>
+            </name>
+            <codeforiati:plan-type>Flash appeal</codeforiati:plan-type>
+            <codeforiati:plan-year>2026</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2026-10-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2026-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
             <code>RIRN26</code>
             <name>
                 <narrative>Islamic Republic of Iran Flash Refugee Response Plan March - May 2026</narrative>
@@ -153,7 +453,7 @@
         <codelist-item status="active">
             <code>FNPL26</code>
             <name>
-                <narrative>Nepal Rasuwa Flood Flash Appeal</narrative>
+                <narrative>Nepal Rasuwa Flood Flash Appeal 2026</narrative>
             </name>
             <codeforiati:plan-type>Flash appeal</codeforiati:plan-type>
             <codeforiati:plan-year>2026</codeforiati:plan-year>
@@ -191,6 +491,26 @@
             <codeforiati:plan-end-date>2026-04-30</codeforiati:plan-end-date>
         </codelist-item>
         <codelist-item status="active">
+            <code>FPNG26</code>
+            <name>
+                <narrative>Papua New Guinea - El Niño Drought Response Plan 2026</narrative>
+            </name>
+            <codeforiati:plan-type>Flash appeal</codeforiati:plan-type>
+            <codeforiati:plan-year>2026</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2026-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2026-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>RREG26e</code>
+            <name>
+                <narrative>Regional Migrant Response Plan for Horn of Africa to Yemen and Southern Africa 2026</narrative>
+            </name>
+            <codeforiati:plan-type>Regional response plan</codeforiati:plan-type>
+            <codeforiati:plan-year>2026</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2026-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2026-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="withdrawn">
             <code>RREG26c</code>
             <name>
                 <narrative>Regional Migrant Response Plan for Horn of Africa to Yemen and Southern Africa 2026</narrative>
@@ -271,6 +591,16 @@
             <codeforiati:plan-end-date>2026-04-30</codeforiati:plan-end-date>
         </codelist-item>
         <codelist-item status="active">
+            <code>RREG26d</code>
+            <name>
+                <narrative>Sudan Emergency: Regional Refugee Response Plan 2026</narrative>
+            </name>
+            <codeforiati:plan-type>Regional response plan</codeforiati:plan-type>
+            <codeforiati:plan-year>2026</codeforiati:plan-year>
+            <codeforiati:plan-start-date>2026-01-01</codeforiati:plan-start-date>
+            <codeforiati:plan-end-date>2026-12-31</codeforiati:plan-end-date>
+        </codelist-item>
+        <codelist-item status="withdrawn">
             <code>RREG26a</code>
             <name>
                 <narrative>Sudan Emergency: Regional Refugee Response Plan 2026</narrative>
