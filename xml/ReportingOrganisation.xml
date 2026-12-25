@@ -25849,8 +25849,8 @@
             <name>
                 <narrative>Listeners without Borders</narrative>
             </name>
-            <codeforiati:organisation-type-code>21</codeforiati:organisation-type-code>
-            <codeforiati:organisation-type>International NGO</codeforiati:organisation-type>
+            <codeforiati:organisation-type-code>22</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>National NGO</codeforiati:organisation-type>
             <codeforiati:hq-country-or-region>Sweden</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>listeners-without-borders</codeforiati:registry-identifier>
         </codelist-item>
@@ -26003,6 +26003,26 @@
             <codeforiati:organisation-type>National NGO</codeforiati:organisation-type>
             <codeforiati:hq-country-or-region>Congo (the Democratic Republic of the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>cerc</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>SE-ON-202100-1074</code>
+            <name>
+                <narrative>Swedish National Archives (Riksarkivet)</narrative>
+            </name>
+            <codeforiati:organisation-type-code>10</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>Government</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Sweden</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>ra</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>US-EIN-93-4155665</code>
+            <name>
+                <narrative>CoolVeg Foundation Inc</narrative>
+            </name>
+            <codeforiati:organisation-type-code>21</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>International NGO</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>United States of America (the)</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>coolveg</codeforiati:registry-identifier>
         </codelist-item>
         <codelist-item status="active">
             <code>SE-ON-802404-5836</code>
