@@ -27,6 +27,132 @@
             <codeforiati:glide-serial>2020-000012</codeforiati:glide-serial>
         </codelist-item>
         <codelist-item status="active">
+            <code>DR-2026-000231-UGA</code>
+            <url>https://glidenumber.net/glide/public/search/details.jsp?glide=23985</url>
+            <codeforiati:event-code>DR</codeforiati:event-code>
+            <codeforiati:event>
+                <narrative>Drought</narrative>
+            </codeforiati:event>
+            <codeforiati:country-code>UGA</codeforiati:country-code>
+            <codeforiati:country>
+                <narrative>Uganda</narrative>
+            </codeforiati:country>
+            <codeforiati:date>2026-12-28</codeforiati:date>
+            <codeforiati:glide-serial>2026-000231</codeforiati:glide-serial>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>DR-2026-000230-TLS</code>
+            <url>https://glidenumber.net/glide/public/search/details.jsp?glide=23984</url>
+            <codeforiati:event-code>DR</codeforiati:event-code>
+            <codeforiati:event>
+                <narrative>Drought</narrative>
+            </codeforiati:event>
+            <codeforiati:country-code>TLS</codeforiati:country-code>
+            <codeforiati:country>
+                <narrative>Timor Leste</narrative>
+            </codeforiati:country>
+            <codeforiati:date>2026-10-28</codeforiati:date>
+            <codeforiati:glide-serial>2026-000230</codeforiati:glide-serial>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>FL-2026-000229-PRY</code>
+            <url>https://glidenumber.net/glide/public/search/details.jsp?glide=23983</url>
+            <codeforiati:event-code>FL</codeforiati:event-code>
+            <codeforiati:event>
+                <narrative>Flood</narrative>
+            </codeforiati:event>
+            <codeforiati:country-code>PRY</codeforiati:country-code>
+            <codeforiati:country>
+                <narrative>Paraguay</narrative>
+            </codeforiati:country>
+            <codeforiati:date>2026-10-16</codeforiati:date>
+            <codeforiati:glide-serial>2026-000229</codeforiati:glide-serial>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>EQ-2026-000228-CHN</code>
+            <url>https://glidenumber.net/glide/public/search/details.jsp?glide=23982</url>
+            <codeforiati:event-code>EQ</codeforiati:event-code>
+            <codeforiati:event>
+                <narrative>Earthquake</narrative>
+            </codeforiati:event>
+            <codeforiati:country-code>CHN</codeforiati:country-code>
+            <codeforiati:country>
+                <narrative>China, People's Republic</narrative>
+            </codeforiati:country>
+            <codeforiati:date>2026-12-26</codeforiati:date>
+            <codeforiati:glide-serial>2026-000228</codeforiati:glide-serial>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>FL-2026-000227-TZA</code>
+            <url>https://glidenumber.net/glide/public/search/details.jsp?glide=23981</url>
+            <codeforiati:event-code>FL</codeforiati:event-code>
+            <codeforiati:event>
+                <narrative>Flood</narrative>
+            </codeforiati:event>
+            <codeforiati:country-code>TZA</codeforiati:country-code>
+            <codeforiati:country>
+                <narrative>Tanzania</narrative>
+            </codeforiati:country>
+            <codeforiati:date>2026-12-26</codeforiati:date>
+            <codeforiati:glide-serial>2026-000227</codeforiati:glide-serial>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>FL-2026-000226-COD</code>
+            <url>https://glidenumber.net/glide/public/search/details.jsp?glide=23980</url>
+            <codeforiati:event-code>FL</codeforiati:event-code>
+            <codeforiati:event>
+                <narrative>Flood</narrative>
+            </codeforiati:event>
+            <codeforiati:country-code>COD</codeforiati:country-code>
+            <codeforiati:country>
+                <narrative>Congo Democratic Republic</narrative>
+            </codeforiati:country>
+            <codeforiati:date>2026-12-21</codeforiati:date>
+            <codeforiati:glide-serial>2026-000226</codeforiati:glide-serial>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>OT-2026-000225-YEM</code>
+            <url>https://glidenumber.net/glide/public/search/details.jsp?glide=23979</url>
+            <codeforiati:event-code>OT</codeforiati:event-code>
+            <codeforiati:event>
+                <narrative>Other</narrative>
+            </codeforiati:event>
+            <codeforiati:country-code>YEM</codeforiati:country-code>
+            <codeforiati:country>
+                <narrative>Yemen</narrative>
+            </codeforiati:country>
+            <codeforiati:date>2026-12-23</codeforiati:date>
+            <codeforiati:glide-serial>2026-000225</codeforiati:glide-serial>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>OT-2026-000223-LBN</code>
+            <url>https://glidenumber.net/glide/public/search/details.jsp?glide=23977</url>
+            <codeforiati:event-code>OT</codeforiati:event-code>
+            <codeforiati:event>
+                <narrative>Other</narrative>
+            </codeforiati:event>
+            <codeforiati:country-code>LBN</codeforiati:country-code>
+            <codeforiati:country>
+                <narrative>Lebanon</narrative>
+            </codeforiati:country>
+            <codeforiati:date>2026-12-01</codeforiati:date>
+            <codeforiati:glide-serial>2026-000223</codeforiati:glide-serial>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>EP-2026-000222-GAB</code>
+            <url>https://glidenumber.net/glide/public/search/details.jsp?glide=23976</url>
+            <codeforiati:event-code>EP</codeforiati:event-code>
+            <codeforiati:event>
+                <narrative>Epidemic</narrative>
+            </codeforiati:event>
+            <codeforiati:country-code>GAB</codeforiati:country-code>
+            <codeforiati:country>
+                <narrative>Gabon</narrative>
+            </codeforiati:country>
+            <codeforiati:date>2026-12-10</codeforiati:date>
+            <codeforiati:glide-serial>2026-000222</codeforiati:glide-serial>
+        </codelist-item>
+        <codelist-item status="active">
             <code>EQ-2026-000221-TUR</code>
             <url>https://glidenumber.net/glide/public/search/details.jsp?glide=23975</url>
             <codeforiati:event-code>EQ</codeforiati:event-code>
@@ -54976,7 +55102,7 @@
             <codeforiati:date>2010-07-17</codeforiati:date>
             <codeforiati:glide-serial>2010-000136</codeforiati:glide-serial>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>FL-2010-000135-JPN</code>
             <url>https://glidenumber.net/glide/public/search/details.jsp?glide=19150</url>
             <codeforiati:event-code>FL</codeforiati:event-code>
