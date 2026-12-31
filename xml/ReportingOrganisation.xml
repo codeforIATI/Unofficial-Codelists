@@ -10,7 +10,7 @@
         </category>
     </metadata>
     <codelist-items>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>AU-5</code>
             <name>
                 <narrative>Australia - Department of  Foreign Affairs and Trade</narrative>
@@ -322,7 +322,7 @@
             <codeforiati:hq-country-or-region>United States of America (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>globalgiving</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-CHC-1029161</code>
             <name>
                 <narrative>Camfed International</narrative>
@@ -595,7 +595,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>ffi_publisher</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-CHC-1020488</code>
             <name>
                 <narrative>Children in Crisis</narrative>
@@ -608,7 +608,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>cic</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-CHC-1090745</code>
             <name>
                 <narrative>ICA:UK</narrative>
@@ -699,7 +699,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>ai_1064413</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-COH-05322719</code>
             <name>
                 <narrative>Opportunity International UK</narrative>
@@ -803,7 +803,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>sendacow</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-CHC-1069208</code>
             <name>
                 <narrative>Trust for Africa's Orphans</narrative>
@@ -1353,7 +1353,7 @@
             <codeforiati:hq-country-or-region>Netherlands</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>bracintl</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-CHC-1098106</code>
             <name>
                 <narrative>Relief International UK</narrative>
@@ -1366,7 +1366,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>ri-uk</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-CHC-1071886</code>
             <name>
                 <narrative>TB Alert</narrative>
@@ -1431,7 +1431,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>ctc</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-CHC-1105851</code>
             <name>
                 <narrative>Christian Aid</narrative>
@@ -1444,7 +1444,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>caid</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-CHC-1139083</code>
             <name>
                 <narrative>Grow Movement</narrative>
@@ -1678,7 +1678,7 @@
             <codeforiati:hq-country-or-region>Germany</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>bmz</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-CHC-1099776</code>
             <name>
                 <narrative>Malaria Consortium</narrative>
@@ -1886,7 +1886,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>sinda</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>XM-DAC-41140</code>
             <name>
                 <narrative>United Nations World Food Programme (WFP)</narrative>
@@ -1938,7 +1938,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>fa</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>IN-AR-775</code>
             <name>
                 <narrative>Pragya India</narrative>
@@ -2003,7 +2003,7 @@
             <codeforiati:hq-country-or-region>Nigeria</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>arfh</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>XM-DAC-46002</code>
             <name>
                 <narrative>African Development Bank</narrative>
@@ -2592,7 +2592,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>eiuk</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-CHC-291333</code>
             <name>
                 <narrative>Feed the Minds</narrative>
@@ -2683,7 +2683,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>mag</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-CHC-1098752</code>
             <name>
                 <narrative>Target TB</narrative>
@@ -2862,7 +2862,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>gecfundmanagerpwc</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-COH-07669775</code>
             <name>
                 <narrative>GEMS Education Solutions</narrative>
@@ -2976,7 +2976,7 @@
             <codeforiati:hq-country-or-region>Netherlands</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>zimmzimm</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>JO-CCD-50544</code>
             <name>
                 <narrative>Arab Reporters for Investigative Journalism</narrative>
@@ -3288,7 +3288,7 @@
             <codeforiati:hq-country-or-region>Netherlands (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>fairfood</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>NL-KVK-41201806</code>
             <name>
                 <narrative>Transnational Institute</narrative>
@@ -3470,7 +3470,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>defra_transparency</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>BE-BCE_KBO-0447404580</code>
             <name>
                 <narrative>Avocats Sans Frontières</narrative>
@@ -3880,7 +3880,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>bioclimate</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-CHC-220949</code>
             <name>
                 <narrative>British Red Cross</narrative>
@@ -3919,7 +3919,7 @@
             <codeforiati:hq-country-or-region>Netherlands (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>rvo</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>NL-KVK-41180500</code>
             <name>
                 <narrative>SeeYou Foundation</narrative>
@@ -4244,7 +4244,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>wccuk</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>MZ-MOJ-F2G1No4</code>
             <name>
                 <narrative>Magariro</narrative>
@@ -4296,7 +4296,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>mifumi_uk</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-CHC-1094272</code>
             <name>
                 <narrative>Project Harar</narrative>
@@ -4465,7 +4465,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>hha</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>NL-KVK-30285304</code>
             <name>
                 <narrative>Sympany+</narrative>
@@ -4712,7 +4712,7 @@
             <codeforiati:hq-country-or-region>United States of America (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>rri</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>KE-RCO-C95110</code>
             <name>
                 <narrative>Kenya Community Development Foundation</narrative>
@@ -4862,7 +4862,7 @@
             <codeforiati:hq-country-or-region>Germany</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>wayamo</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-COH-294860</code>
             <name>
                 <narrative>ADD International (Action on Disability and Development)</narrative>
@@ -5097,7 +5097,7 @@
             <codeforiati:hq-country-or-region>Denmark</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>ibis_denmark</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>NL-KVK-41160054</code>
             <name>
                 <narrative>Cordaid</narrative>
@@ -5559,7 +5559,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>opml</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-COH-SC301345</code>
             <name>
                 <narrative>Upper Quartile</narrative>
@@ -5572,7 +5572,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>uq</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>NL-KVK-32037590</code>
             <name>
                 <narrative>International Procurement Agency</narrative>
@@ -5689,7 +5689,7 @@
             <codeforiati:hq-country-or-region>Kenya</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>aas</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-CHC-1101217</code>
             <name>
                 <narrative>LAMB Health Care Foundation</narrative>
@@ -5871,7 +5871,7 @@
             <codeforiati:hq-country-or-region>Netherlands (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>dai</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>US-GOV-18</code>
             <name>
                 <narrative>Millennium Challenge Corporation</narrative>
@@ -5933,7 +5933,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>waterworks</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>NL-KVK-30214009</code>
             <name>
                 <narrative>PAX</narrative>
@@ -6138,7 +6138,7 @@
             <codeforiati:hq-country-or-region>Netherlands (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>awepa</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>NL-KVK-40594571</code>
             <name>
                 <narrative>Simavi</narrative>
@@ -6151,7 +6151,7 @@
             <codeforiati:hq-country-or-region>Netherlands (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>simavi</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>NL-KVK-41118168</code>
             <name>
                 <narrative>Stichting Woord en Daad</narrative>
@@ -6255,7 +6255,7 @@
             <codeforiati:hq-country-or-region>Netherlands (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>hai</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>NI-MIGOB-3602</code>
             <name>
                 <narrative>Fondo Centroamericano de Mujeres</narrative>
@@ -6320,7 +6320,7 @@
             <codeforiati:hq-country-or-region>Zimbabwe</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>fact</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-CHC-222655</code>
             <name>
                 <narrative>Liverpool School of Tropical Medicine</narrative>
@@ -6408,7 +6408,7 @@
             <codeforiati:hq-country-or-region>Netherlands (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>nfp</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>NL-KVK-41208813</code>
             <name>
                 <narrative>Defence for Children International Netherlands - ECPAT Netherlands</narrative>
@@ -6659,7 +6659,7 @@
             <codeforiati:hq-country-or-region>Netherlands (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>fwf</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>NL-KVK-40530953</code>
             <name>
                 <narrative>Amnesty International The Netherlands</narrative>
@@ -6802,7 +6802,7 @@
             <codeforiati:hq-country-or-region>Netherlands (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>nl-kvk-54436222-27541</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-COH-01846493</code>
             <name>
                 <narrative>AECOM</narrative>
@@ -7030,7 +7030,7 @@
             <codeforiati:hq-country-or-region>(No country assigned)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>cabi</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>US-EIN-52-1764268</code>
             <name>
                 <narrative>BSR</narrative>
@@ -7063,7 +7063,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>medaccess</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>NL-KVK-40530156</code>
             <name>
                 <narrative>COC Nederland</narrative>
@@ -7076,7 +7076,7 @@
             <codeforiati:hq-country-or-region>Netherlands (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>cocnl_publisher</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>NL-KVK-41078390</code>
             <name>
                 <narrative>European Journalism Centre</narrative>
@@ -7258,7 +7258,7 @@
             <codeforiati:hq-country-or-region>Uganda</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>amrefug</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-CHC-228248</code>
             <name>
                 <narrative>ODI Global</narrative>
@@ -7346,7 +7346,7 @@
             <codeforiati:hq-country-or-region>South Africa</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>nj_1</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>FI-PRO-139407</code>
             <name>
                 <narrative>Caritas Finland</narrative>
@@ -7372,7 +7372,7 @@
             <codeforiati:hq-country-or-region>United States of America (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>ifcwbg</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>US-EIN-550825466</code>
             <name>
                 <narrative>IntraHealth International</narrative>
@@ -7554,7 +7554,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>lts</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-CHC-1126281</code>
             <name>
                 <narrative>Human Relief Foundation</narrative>
@@ -8212,7 +8212,7 @@
             <codeforiati:hq-country-or-region>Kenya</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>uhai-eashri</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>CZ-ICO-25755277</code>
             <name>
                 <narrative>People in Need</narrative>
@@ -8235,7 +8235,7 @@
             <codeforiati:hq-country-or-region>South Africa</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>cal_2000-pu</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>BE-BCE_KBO-0427736148</code>
             <name>
                 <narrative>Trias</narrative>
@@ -8437,7 +8437,7 @@
             <codeforiati:hq-country-or-region>Netherlands (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>wfm-igp</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-CHC-1091105</code>
             <name>
                 <narrative>Meningitis Research Foundation</narrative>
@@ -8525,7 +8525,7 @@
             <codeforiati:hq-country-or-region>Switzerland</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>hsi</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>NL-KVK-30195730</code>
             <name>
                 <narrative>MVO Nederland</narrative>
@@ -8629,7 +8629,7 @@
             <codeforiati:hq-country-or-region>Netherlands (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>acwfs_vu</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>ET-MOT-020/4/007</code>
             <name>
                 <narrative>Ethiopian Horticulture Producer Exporters Association (EHPEA)</narrative>
@@ -8769,7 +8769,7 @@
             <codeforiati:hq-country-or-region>Belgium</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>vlir-uos</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>ET-CSA-0009</code>
             <name>
                 <narrative>Development Expertise Center</narrative>
@@ -8779,7 +8779,7 @@
             <codeforiati:hq-country-or-region>Ethiopia</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>dec_ethiopia</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>AR-CENOC-16969-A</code>
             <name>
                 <narrative>Fundación Fondo Mujeres del Sur</narrative>
@@ -8805,7 +8805,7 @@
             <codeforiati:hq-country-or-region>United States of America (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>unf</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>XM-DAC-47058</code>
             <name>
                 <narrative>International IDEA</narrative>
@@ -8831,7 +8831,7 @@
             <codeforiati:hq-country-or-region>Netherlands (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>ihedelft</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>US-EIN-13-2626135</code>
             <name>
                 <narrative>TechnoServe</narrative>
@@ -8857,7 +8857,7 @@
             <codeforiati:hq-country-or-region>Mozambique</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>aias</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>XM-DAC-46009</code>
             <name>
                 <narrative>Caribbean Development Bank (CDB)</narrative>
@@ -9114,7 +9114,7 @@
             <codeforiati:hq-country-or-region>Ethiopia</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>sacethiopia</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>RS-APR-17062603</code>
             <name>
                 <narrative>Caritas Serbia</narrative>
@@ -9215,7 +9215,7 @@
             <codeforiati:hq-country-or-region>Netherlands (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>wfaf</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>NL-KVK-41150085</code>
             <name>
                 <narrative>Nuffic</narrative>
@@ -9293,7 +9293,7 @@
             <codeforiati:hq-country-or-region>United States of America (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>populationcouncil</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>SN-NINEA-621108990A0</code>
             <name>
                 <narrative>Panos Institute West Africa (PIWA)</narrative>
@@ -9384,7 +9384,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>universityofbirmingham</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>MZ-NUIT-600000381</code>
             <name>
                 <narrative>Fundo de Investimento e Patrimonio do Abastecimento de Água (FIPAG)</narrative>
@@ -9618,7 +9618,7 @@
             <codeforiati:hq-country-or-region>Belgium</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>ngo-federatie</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>CA-CRA_ACR-872374426</code>
             <name>
                 <narrative>War Child Canada</narrative>
@@ -9670,7 +9670,7 @@
             <codeforiati:hq-country-or-region>Ethiopia</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>orbis_ethiopia</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>BE-BCE_KBO-0461076236</code>
             <name>
                 <narrative>Centre Tricontinental - CETRI</narrative>
@@ -9800,7 +9800,7 @@
             <codeforiati:hq-country-or-region>(No country assigned)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>unocha-cbpf</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>BE-BCE_KBO-0424198222</code>
             <name>
                 <narrative>Association for Cultural Technical and Educational Cooperation (ACTEC)</narrative>
@@ -9852,7 +9852,7 @@
             <codeforiati:hq-country-or-region>United States of America (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>orbis_international</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>BE-BCE_KBO-0474198059</code>
             <name>
                 <narrative>Africalia</narrative>
@@ -9995,7 +9995,7 @@
             <codeforiati:hq-country-or-region>Denmark</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>niras</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>NL-KVK-62066064</code>
             <name>
                 <narrative>GOGLA - Global Off-Grid Lighting Association</narrative>
@@ -10213,7 +10213,7 @@
             <codeforiati:hq-country-or-region>Belgium</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>mmha</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>NL-KVK-34185938</code>
             <name>
                 <narrative>Access to Medicine Foundation</narrative>
@@ -10548,7 +10548,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>aak</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>BE-BCE_KBO-0409597544</code>
             <name>
                 <narrative>FONCABA ASBL KBA VZW</narrative>
@@ -10620,7 +10620,7 @@
             <codeforiati:hq-country-or-region>Belgium</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>111111_publisher</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>BE-BCE_KBO-0415365777</code>
             <name>
                 <narrative>Oxfam Wereldwinkels</narrative>
@@ -10633,7 +10633,7 @@
             <codeforiati:hq-country-or-region>Belgium</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>oww</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>JO-MSD-2013011100066</code>
             <name>
                 <narrative>Queen Rania Foundation for Education and Development</narrative>
@@ -10715,7 +10715,7 @@
             <codeforiati:hq-country-or-region>Switzerland</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>iom</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>BE-BCE_KBO-0416867297</code>
             <name>
                 <narrative>KIYO</narrative>
@@ -10767,7 +10767,7 @@
             <codeforiati:hq-country-or-region>Belgium</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>ares</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>BE-BCE_KBO-0474912493</code>
             <name>
                 <narrative>Dynamo International asbl</narrative>
@@ -10962,7 +10962,7 @@
             <codeforiati:hq-country-or-region>Belgium</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>mondefemmes</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>BE-BCE_KBO-0417549465</code>
             <name>
                 <narrative>Coopération par l'Education et la Culture</narrative>
@@ -11652,7 +11652,7 @@
             <codeforiati:hq-country-or-region>India</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>solidaridad-ssea</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GH-DSW-5574</code>
             <name>
                 <narrative>Solidaridad West Africa</narrative>
@@ -11665,7 +11665,7 @@
             <codeforiati:hq-country-or-region>Ghana</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>solidaridad-waf</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>XI-IATI-FIABEL</code>
             <name>
                 <narrative>Fiabel</narrative>
@@ -11961,7 +11961,7 @@
             <codeforiati:hq-country-or-region>Kenya</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>icraf_</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-COH-10633588</code>
             <name>
                 <narrative>Abt Britain Limited</narrative>
@@ -12046,7 +12046,7 @@
             <codeforiati:hq-country-or-region>Palestine, State of</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>wclac</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>XI-IATI-MIF</code>
             <name>
                 <narrative>Multilateral Investment Fund</narrative>
@@ -12108,7 +12108,7 @@
             <codeforiati:hq-country-or-region>Lebanon</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>marsa_welead</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>US-EIN-134166228</code>
             <name>
                 <narrative>Acumen</narrative>
@@ -12199,7 +12199,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>concordis</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>CR-RPJ-3-006-125548</code>
             <name>
                 <narrative>Fundacion Acceso</narrative>
@@ -12525,7 +12525,7 @@
             <codeforiati:hq-country-or-region>(No country assigned)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>agresults</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>BJ-IFU-4201710116446</code>
             <name>
                 <narrative>Institut National de l'Eau, Benin</narrative>
@@ -12717,7 +12717,7 @@
             <codeforiati:hq-country-or-region>Benin</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>lalo</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GH-RGD-CG109732014</code>
             <name>
                 <narrative>Third World Network Africa</narrative>
@@ -12792,7 +12792,7 @@
             <codeforiati:hq-country-or-region>Benin</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>bopa</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>BJ-IFU-6201001843703</code>
             <name>
                 <narrative>Commune de Akpro-Missérété - Bénin</narrative>
@@ -12844,7 +12844,7 @@
             <codeforiati:hq-country-or-region>Benin</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>ifangni</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>SE-ON-802004-1524</code>
             <name>
                 <narrative>We Effect</narrative>
@@ -12883,7 +12883,7 @@
             <codeforiati:hq-country-or-region>Kenya</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>nchrdk</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>ZA-NPO-006-981</code>
             <name>
                 <narrative>Institute for Security Studies</narrative>
@@ -13124,7 +13124,7 @@
             <codeforiati:hq-country-or-region>Somalia</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>nagaad</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-CHC-1118528</code>
             <name>
                 <narrative>Child.org</narrative>
@@ -13345,7 +13345,7 @@
             <codeforiati:hq-country-or-region>Netherlands (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>universiteit_leiden</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>NL-KVK-72849770</code>
             <name>
                 <narrative>Stichting Beheer Subsidiegelden DRA</narrative>
@@ -13651,7 +13651,7 @@
             <codeforiati:hq-country-or-region>United States of America (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>shn</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-COH-08212556</code>
             <name>
                 <narrative>PositiveNegatives</narrative>
@@ -13742,7 +13742,7 @@
             <codeforiati:hq-country-or-region>Netherlands (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>knmi</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>PK-SEC-0105957</code>
             <name>
                 <narrative>Sehat Kahani (Community Innovation Hub)</narrative>
@@ -14061,7 +14061,7 @@
             <codeforiati:hq-country-or-region>Canada</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>opennorth</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>DK-CVR-20356731</code>
             <name>
                 <narrative>PlanBørnefonden</narrative>
@@ -14139,7 +14139,7 @@
             <codeforiati:hq-country-or-region>Nigeria</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>clerd-prpi</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-CHC-1140288</code>
             <name>
                 <narrative>The Fred Hollows Foundation (UK)</narrative>
@@ -14435,7 +14435,7 @@
             <codeforiati:hq-country-or-region>Kenya</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>afelt</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>DE-CR-RA000217-HRB121747B</code>
             <name>
                 <narrative>Democracy Reporting International gGmbH</narrative>
@@ -14461,7 +14461,7 @@
             <codeforiati:hq-country-or-region>Benin</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>carebenintogo</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-COH-02693163</code>
             <name>
                 <narrative>Westminster Foundation for Democracy</narrative>
@@ -14552,7 +14552,7 @@
             <codeforiati:hq-country-or-region>United States of America (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>alab</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>XI-GRID-grid.419346.d</code>
             <name>
                 <narrative>International Food Policy Research Institute</narrative>
@@ -14630,7 +14630,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>whw2019</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>US-EIN-522112460</code>
             <name>
                 <narrative>IMA World Health</narrative>
@@ -14773,7 +14773,7 @@
             <codeforiati:hq-country-or-region>Jordan</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>jrf</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>XM-OCHA-HPC6770</code>
             <name>
                 <narrative>King Salman Humanitarian Aid and Relief Centre</narrative>
@@ -14812,7 +14812,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>transafrica19</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>CH-FDJP-CHE107828868</code>
             <name>
                 <narrative>Swisscontact</narrative>
@@ -14988,7 +14988,7 @@
             <codeforiati:hq-country-or-region>Italy</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>cesvi</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-CHC-282305</code>
             <name>
                 <narrative>Minority Rights Group</narrative>
@@ -15187,7 +15187,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>rcel</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>CH-FDJP-CHE110141200</code>
             <name>
                 <narrative>Drugs for Neglected Diseases initiative (DNDi)</narrative>
@@ -15278,7 +15278,7 @@
             <codeforiati:hq-country-or-region>United States of America (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>iavi</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>KE-RCO-CPR/2011/63463</code>
             <name>
                 <narrative>Partnership for African Social &amp; Governance Research (PASGR)</narrative>
@@ -15360,7 +15360,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>taginternational</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-UKPRN-10007801</code>
             <name>
                 <narrative>University of Plymouth</narrative>
@@ -15471,7 +15471,7 @@
             <codeforiati:hq-country-or-region>Jordan</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>josa</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>US-EIN-53-0196584</code>
             <name>
                 <narrative>The George Washington University</narrative>
@@ -15507,7 +15507,7 @@
             <codeforiati:hq-country-or-region>Nigeria</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>neem</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>US-EIN-23-2220051</code>
             <name>
                 <narrative>iDE</narrative>
@@ -15667,7 +15667,7 @@
             <codeforiati:hq-country-or-region>Yemen</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>yffhsd</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-COH-02863827</code>
             <name>
                 <narrative>ClientEarth</narrative>
@@ -15706,7 +15706,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>uodcepmlp</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>ZW-ROD-MA0000405/2015</code>
             <name>
                 <narrative>Young Africa International HUB</narrative>
@@ -15979,7 +15979,7 @@
             <codeforiati:hq-country-or-region>Switzerland</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>sas_sana</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>ET-CSA-0475</code>
             <name>
                 <narrative>Family Guidance Association of Ethiopia</narrative>
@@ -16367,7 +16367,7 @@
             <codeforiati:hq-country-or-region>France</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>hi_fed</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>US-EIN-82-3941326</code>
             <name>
                 <narrative>Luminate Foundation Inc.</narrative>
@@ -16660,7 +16660,7 @@
             <codeforiati:hq-country-or-region>Congo (the Democratic Republic of the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>dkt_drc</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>JO-CCD-200104681</code>
             <name>
                 <narrative>Leaders of Tomorrow</narrative>
@@ -16673,7 +16673,7 @@
             <codeforiati:hq-country-or-region>Jordan</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>sqf</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>AE-HFZA-1526</code>
             <name>
                 <narrative>Altai Consulting</narrative>
@@ -16709,7 +16709,7 @@
             <codeforiati:hq-country-or-region>(No country assigned)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>7272</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>YE-MSAL-473-2001</code>
             <name>
                 <narrative>Family Counseling and Development Foundation</narrative>
@@ -16722,7 +16722,7 @@
             <codeforiati:hq-country-or-region>Yemen</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>fcdf</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>ET-CSA-1327</code>
             <name>
                 <narrative>Justice For All Prison Fellowship Ethiopia</narrative>
@@ -16807,7 +16807,7 @@
             <codeforiati:hq-country-or-region>Netherlands (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>palladium_eur</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>NL-KVK-50744984</code>
             <name>
                 <narrative>BoP Innovation Center</narrative>
@@ -17192,7 +17192,7 @@
             <codeforiati:hq-country-or-region>United States of America (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>wbtf</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-COH-11373728</code>
             <name>
                 <narrative>Cowater UK Limited</narrative>
@@ -17426,7 +17426,7 @@
             <codeforiati:hq-country-or-region>Jordan</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>pfg</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>XI-IATI-WVDRC</code>
             <name>
                 <narrative>World Vision Democratic Republic of Congo</narrative>
@@ -18058,7 +18058,7 @@
             <codeforiati:hq-country-or-region>United States of America (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>undco</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-COH-02871809</code>
             <name>
                 <narrative>Global Witness</narrative>
@@ -18367,7 +18367,7 @@
             <codeforiati:hq-country-or-region>United States of America (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>mdif</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>KE-RCO-PLC-MYSMV2</code>
             <name>
                 <narrative>EABX</narrative>
@@ -18465,7 +18465,7 @@
             <codeforiati:hq-country-or-region>Kenya</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>oca</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-COH-RC000652</code>
             <name>
                 <narrative>University of Essex</narrative>
@@ -18663,7 +18663,7 @@
             <codeforiati:hq-country-or-region>Uganda</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>siharegional</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GH-RGD-CG001532017</code>
             <name>
                 <narrative>PPAG</narrative>
@@ -18676,7 +18676,7 @@
             <codeforiati:hq-country-or-region>Ghana</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>ppag_123</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>NL-KVK-69759103</code>
             <name>
                 <narrative>Laterite B.V.</narrative>
@@ -18719,7 +18719,7 @@
             <codeforiati:hq-country-or-region>Italy</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>sosvdb_italia</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>KE-NCB-218-051-9263-33</code>
             <name>
                 <narrative>Young Women's Christian Association of Kenya</narrative>
@@ -18837,7 +18837,7 @@
             <codeforiati:hq-country-or-region>Indonesia</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>pekka_21</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>NG-CAC-IT-NO96562</code>
             <name>
                 <narrative>Olamma Cares Foundation</narrative>
@@ -18876,7 +18876,7 @@
             <codeforiati:hq-country-or-region>Germany</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>iza</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>CA_ON-ONT-1783682</code>
             <name>
                 <narrative>Gender at Work</narrative>
@@ -18909,7 +18909,7 @@
             <codeforiati:hq-country-or-region>South Africa</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>sisonke</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>UG-204CBO-JJA02202000348</code>
             <name>
                 <narrative>Jinja district union of persons with disabilities</narrative>
@@ -19434,7 +19434,7 @@
             <codeforiati:hq-country-or-region>Colombia</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>gaia</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>BF-MATD-2407</code>
             <name>
                 <narrative>Secrétariat Permanent des Organisation non-gouvernementales du Burkina Faso (SPONG-BURKINA)</narrative>
@@ -19494,7 +19494,7 @@
             <codeforiati:hq-country-or-region>India</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>cividep</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>KE-NCB-218051200602584403</code>
             <name>
                 <narrative>Akili Dada</narrative>
@@ -19534,7 +19534,7 @@
             <codeforiati:hq-country-or-region>Pakistan</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>iop-rmu</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>XM-DAC-46021</code>
             <name>
                 <narrative>BANQUE OUEST AFRICAINE DE DEVELOPPEMENT</narrative>
@@ -19674,7 +19674,7 @@
             <codeforiati:hq-country-or-region>Tunisia</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>cemi</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>SN-NINEA-21516110A0</code>
             <name>
                 <narrative>Goree Institute</narrative>
@@ -19854,7 +19854,7 @@
             <codeforiati:hq-country-or-region>South Sudan</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>avsi-ssd</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>DK-CVR-25825012</code>
             <name>
                 <narrative>SOS Børnebyerne</narrative>
@@ -19864,7 +19864,7 @@
             <codeforiati:hq-country-or-region>Denmark</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>sosdk</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>US-EIN-81-2108637</code>
             <name>
                 <narrative>Dalberg Catalyst</narrative>
@@ -20174,7 +20174,7 @@
             <codeforiati:hq-country-or-region>Indonesia</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>tifa_foundation</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>061660068</code>
             <name>
                 <narrative>Innovations for Poverty Action</narrative>
@@ -20264,7 +20264,7 @@
             <codeforiati:hq-country-or-region>Colombia</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>opepa</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>CH-FDJP-110.162.567</code>
             <name>
                 <narrative>FIND</narrative>
@@ -20364,7 +20364,7 @@
             <codeforiati:hq-country-or-region>Colombia</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>fedesarrollo</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>NL-KVK-24428291</code>
             <name>
                 <narrative>Acacia Water</narrative>
@@ -20624,7 +20624,7 @@
             <codeforiati:hq-country-or-region>Kenya</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>sp</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>NG-CAC-RC-1368639</code>
             <name>
                 <narrative>Infrastructure Credit Guarantee Company Limited</narrative>
@@ -20874,7 +20874,7 @@
             <codeforiati:hq-country-or-region>United Kingdom</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>testdave</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>KE-KRA-P052007235U</code>
             <name>
                 <narrative>Imfact Working Capital Solutions Limited</narrative>
@@ -21154,7 +21154,7 @@
             <codeforiati:hq-country-or-region>United Kingdom of Great Britain and Northern Ireland (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>gisf</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-GOR-PB57</code>
             <name>
                 <narrative>Marine Management Organisation</narrative>
@@ -21384,7 +21384,7 @@
             <codeforiati:hq-country-or-region>Brazil</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>_cebrap</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>NL-KVK-34123218</code>
             <name>
                 <narrative>Rijksakademie van beeldende kunsten</narrative>
@@ -21564,7 +21564,7 @@
             <codeforiati:hq-country-or-region>France</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>premiere-urgence</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>BD-ROC-C-150855</code>
             <name>
                 <narrative>YY Ventures</narrative>
@@ -21574,7 +21574,7 @@
             <codeforiati:hq-country-or-region>Bangladesh</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>yy_ventures</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>BD-NAB-0841</code>
             <name>
                 <narrative>Center for Natural Resource Studies (CNRS)</narrative>
@@ -21664,7 +21664,7 @@
             <codeforiati:hq-country-or-region>Netherlands (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>wcaf</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>YE-MSAL-32-M-2008</code>
             <name>
                 <narrative>Studies &amp; Economic Media Center (SEMC)</narrative>
@@ -21714,7 +21714,7 @@
             <codeforiati:hq-country-or-region>India</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>sparc_iati</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>NL-KVK-75373750</code>
             <name>
                 <narrative>Institute for Community Based Sociotherapy</narrative>
@@ -21724,7 +21724,7 @@
             <codeforiati:hq-country-or-region>Netherlands (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>ic-bs_24</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>PK-NTN-2158581-4</code>
             <name>
                 <narrative>Shirkat Gah-Women's Resource Centre</narrative>
@@ -21874,7 +21874,7 @@
             <codeforiati:hq-country-or-region>Ghana</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>idh-ghana</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>US-EIN-042241718</code>
             <name>
                 <narrative>Education Development Center, Inc.</narrative>
@@ -21944,7 +21944,7 @@
             <codeforiati:hq-country-or-region>Burundi</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>ajebudi_2024</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>CH-FDJP-CHE-390.672.238</code>
             <name>
                 <narrative>NatureFinance</narrative>
@@ -21954,7 +21954,7 @@
             <codeforiati:hq-country-or-region>Switzerland</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>nf2022</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>RW-RRA-121040504</code>
             <name>
                 <narrative>Africa Climate Ventures</narrative>
@@ -22094,7 +22094,7 @@
             <codeforiati:hq-country-or-region>(No country assigned)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>nl_tud</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>CH-FDJP-6602621019-7</code>
             <name>
                 <narrative>Fight for Humanity</narrative>
@@ -22154,7 +22154,7 @@
             <codeforiati:hq-country-or-region>Egypt</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>outreach_egypt</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>KE-KRA-P052193943Z</code>
             <name>
                 <narrative>Nairobi Climate Network</narrative>
@@ -22184,7 +22184,7 @@
             <codeforiati:hq-country-or-region>Burkina Faso</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>bfrri</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-UKPRN-10007789</code>
             <name>
                 <narrative>University of East Anglia</narrative>
@@ -22324,7 +22324,7 @@
             <codeforiati:hq-country-or-region>Indonesia</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>medicine_ub</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>GB-COH-OC423567</code>
             <name>
                 <narrative>Gridworks Development Partners</narrative>
@@ -22364,7 +22364,7 @@
             <codeforiati:hq-country-or-region>Pakistan</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>bveins</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>AT-ZVR-482616437</code>
             <name>
                 <narrative>HOPE'87 - Hundreds of Original Projects for Employment</narrative>
@@ -22604,7 +22604,7 @@
             <codeforiati:hq-country-or-region>South Africa</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>sci2025</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>ZA-CIP-2007-012585-08</code>
             <name>
                 <narrative>Reach Digital Health NPC</narrative>
@@ -22804,7 +22804,7 @@
             <codeforiati:hq-country-or-region>Ghana</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>nhrc</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>US-SAM-VJ8RGVMEPAT7</code>
             <name>
                 <narrative>New Digital Trade Coalition Inc.</narrative>
@@ -23114,7 +23114,7 @@
             <codeforiati:hq-country-or-region>Botswana</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>university-of-botswana</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>SE-ON-8020028133</code>
             <name>
                 <narrative>RFSU</narrative>
@@ -23184,7 +23184,7 @@
             <codeforiati:hq-country-or-region>Uganda</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>hanu</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>BE-BCE_KBO-0461977940</code>
             <name>
                 <narrative>Frères des Hommes</narrative>
@@ -23484,7 +23484,7 @@
             <codeforiati:hq-country-or-region>Sweden</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>fsuf</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>SE-ON-855100-9882</code>
             <name>
                 <narrative>Jordens Vänner / Friends of the Earth Sweden</narrative>
@@ -24134,7 +24134,7 @@
             <codeforiati:hq-country-or-region>Tanzania, the United Republic of</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>gc_tanzania</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>MZ-MOJ-105040119</code>
             <name>
                 <narrative>HelpAge Mozambique</narrative>
@@ -24284,7 +24284,7 @@
             <codeforiati:hq-country-or-region>United States of America (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>p2h</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>XM-DAC-47105</code>
             <name>
                 <narrative>Common Fund for Commodities</narrative>
@@ -25054,7 +25054,7 @@
             <codeforiati:hq-country-or-region>Philippines (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>nupl</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>XI-ROR-03r8z3t63</code>
             <name>
                 <narrative>University of NSW</narrative>
@@ -25764,7 +25764,7 @@
             <codeforiati:hq-country-or-region>Sweden</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>skv_72</codeforiati:registry-identifier>
         </codelist-item>
-        <codelist-item status="active">
+        <codelist-item status="withdrawn">
             <code>SE-ON-885501-0453</code>
             <name>
                 <narrative>Färnebo folkhögskola</narrative>
@@ -25835,6 +25835,16 @@
             <codeforiati:registry-identifier>samrc</codeforiati:registry-identifier>
         </codelist-item>
         <codelist-item status="active">
+            <code>SE-ON-802412-2668</code>
+            <name>
+                <narrative>Fair Action</narrative>
+            </name>
+            <codeforiati:organisation-type-code>22</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>National NGO</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Sweden</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>fairaction</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
             <code>SE-ON-802482-4115</code>
             <name>
                 <narrative>Insamlingsstiftelsen Shared City Foundation</narrative>
@@ -25849,8 +25859,8 @@
             <name>
                 <narrative>Listeners without Borders</narrative>
             </name>
-            <codeforiati:organisation-type-code>21</codeforiati:organisation-type-code>
-            <codeforiati:organisation-type>International NGO</codeforiati:organisation-type>
+            <codeforiati:organisation-type-code>22</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>National NGO</codeforiati:organisation-type>
             <codeforiati:hq-country-or-region>Sweden</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>listeners-without-borders</codeforiati:registry-identifier>
         </codelist-item>
@@ -25985,6 +25995,16 @@
             <codeforiati:registry-identifier>rides</codeforiati:registry-identifier>
         </codelist-item>
         <codelist-item status="active">
+            <code>SE-ON-802522-4729</code>
+            <name>
+                <narrative>Noaks Ark Mosaik</narrative>
+            </name>
+            <codeforiati:organisation-type-code>23</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>Regional NGO</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Sweden</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>noaksarkmosaik</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
             <code>SL-NRA-1000052362</code>
             <name>
                 <narrative>We Are Purposeful</narrative>
@@ -26103,6 +26123,36 @@
             <codeforiati:organisation-type>National NGO</codeforiati:organisation-type>
             <codeforiati:hq-country-or-region>Philippines (the)</codeforiati:hq-country-or-region>
             <codeforiati:registry-identifier>migrasia</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>SE-ON-867200-7393</code>
+            <name>
+                <narrative>Gambiagrupperna</narrative>
+            </name>
+            <codeforiati:organisation-type-code>21</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>International NGO</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Sweden</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>g-g78</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>US-EIN-93-4155665</code>
+            <name>
+                <narrative>CoolVeg Foundation Inc</narrative>
+            </name>
+            <codeforiati:organisation-type-code>21</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>International NGO</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>United States of America (the)</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>coolveg</codeforiati:registry-identifier>
+        </codelist-item>
+        <codelist-item status="active">
+            <code>SE-ON-202100-1074</code>
+            <name>
+                <narrative>Swedish National Archives (Riksarkivet)</narrative>
+            </name>
+            <codeforiati:organisation-type-code>10</codeforiati:organisation-type-code>
+            <codeforiati:organisation-type>Government</codeforiati:organisation-type>
+            <codeforiati:hq-country-or-region>Sweden</codeforiati:hq-country-or-region>
+            <codeforiati:registry-identifier>ra</codeforiati:registry-identifier>
         </codelist-item>
         <codelist-item status="active">
             <code>SE-ON-802497-5123</code>
